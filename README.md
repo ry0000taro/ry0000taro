@@ -26,5 +26,6 @@
 ## Contact
 
 <a href="https://x.com/ry0000taro"><img src="https://img.shields.io/badge/-%40ry0000taro-15151a?style=flat-square&logo=x&logoColor=white" alt="X: @ry0000taro"></a>
+<a href="https://qiita.com/ry0000taro"><img src="https://img.shields.io/badge/-QIITA-15151a?style=flat-square" alt="Qiita"></a>
 
-<!-- 後で追加(Qiita / Zenn など) -->
+<!-- 後で追加(Zenn など) -->
